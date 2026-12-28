@@ -1,0 +1,28 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2469,
+      "val_mAP50": 0.0417,
+      "val_AP50_vdv_gan": 0.0833,
+      "val_AP50_vdv_xa": 0.0,
+      "lr": 5.25e-05,
+      "time_sec": 7.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6652,
+      "val_mAP50": 0.0216,
+      "val_AP50_vdv_gan": 0.0432,
+      "val_AP50_vdv_xa": 0.0,
+      "lr": 5e-06,
+      "time_sec": 7.6
+    }
+  ],
+  "best_val_mAP50": 0.0416666679084301,
+  "test_metrics": {
+    "mAP50": 0.01992325927130878,
+    "AP50_vdv_gan": 0.03984651854261756,
+    "AP50_vdv_xa": 0.0
+  }
+}

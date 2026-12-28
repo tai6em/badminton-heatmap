@@ -1,0 +1,20 @@
+{
+  "mode": "auto_by_match",
+  "train_matches": [
+    "smoke_match_3"
+  ],
+  "val_matches": [
+    "smoke_match_1"
+  ],
+  "test_matches": [
+    "smoke_match_2"
+  ],
+  "num_train": 4,
+  "num_val": 4,
+  "num_test": 4,
+  "classes": [
+    "__background__",
+    "vdv_gan",
+    "vdv_xa"
+  ]
+}

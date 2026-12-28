@@ -1,0 +1,190 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.0595,
+      "val_mAP50": 0.8584,
+      "val_AP50_vdv_gan": 0.9179,
+      "val_AP50_vdv_xa": 0.7989,
+      "lr": 9.94e-05,
+      "time_sec": 20.6
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9376,
+      "val_mAP50": 0.9069,
+      "val_AP50_vdv_gan": 0.9792,
+      "val_AP50_vdv_xa": 0.8347,
+      "lr": 9.77e-05,
+      "time_sec": 10.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7337,
+      "val_mAP50": 0.8851,
+      "val_AP50_vdv_gan": 0.9638,
+      "val_AP50_vdv_xa": 0.8063,
+      "lr": 9.48e-05,
+      "time_sec": 10.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6375,
+      "val_mAP50": 0.94,
+      "val_AP50_vdv_gan": 0.9929,
+      "val_AP50_vdv_xa": 0.8871,
+      "lr": 9.09e-05,
+      "time_sec": 10.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5777,
+      "val_mAP50": 0.9402,
+      "val_AP50_vdv_gan": 0.9895,
+      "val_AP50_vdv_xa": 0.8908,
+      "lr": 8.61e-05,
+      "time_sec": 10.4
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5679,
+      "val_mAP50": 0.9367,
+      "val_AP50_vdv_gan": 0.9905,
+      "val_AP50_vdv_xa": 0.8829,
+      "lr": 8.04e-05,
+      "time_sec": 10.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5379,
+      "val_mAP50": 0.9435,
+      "val_AP50_vdv_gan": 0.9883,
+      "val_AP50_vdv_xa": 0.8988,
+      "lr": 7.41e-05,
+      "time_sec": 10.2
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.4815,
+      "val_mAP50": 0.894,
+      "val_AP50_vdv_gan": 0.9706,
+      "val_AP50_vdv_xa": 0.8174,
+      "lr": 6.72e-05,
+      "time_sec": 10.3
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4386,
+      "val_mAP50": 0.9267,
+      "val_AP50_vdv_gan": 0.9928,
+      "val_AP50_vdv_xa": 0.8605,
+      "lr": 5.99e-05,
+      "time_sec": 10.3
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.4272,
+      "val_mAP50": 0.8896,
+      "val_AP50_vdv_gan": 0.9902,
+      "val_AP50_vdv_xa": 0.7891,
+      "lr": 5.25e-05,
+      "time_sec": 10.4
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3795,
+      "val_mAP50": 0.8795,
+      "val_AP50_vdv_gan": 0.9672,
+      "val_AP50_vdv_xa": 0.7917,
+      "lr": 4.51e-05,
+      "time_sec": 10.7
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3462,
+      "val_mAP50": 0.9128,
+      "val_AP50_vdv_gan": 0.9629,
+      "val_AP50_vdv_xa": 0.8627,
+      "lr": 3.78e-05,
+      "time_sec": 10.5
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.2945,
+      "val_mAP50": 0.8992,
+      "val_AP50_vdv_gan": 0.9352,
+      "val_AP50_vdv_xa": 0.8631,
+      "lr": 3.09e-05,
+      "time_sec": 10.8
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.2758,
+      "val_mAP50": 0.9296,
+      "val_AP50_vdv_gan": 0.9886,
+      "val_AP50_vdv_xa": 0.8706,
+      "lr": 2.46e-05,
+      "time_sec": 10.5
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.2374,
+      "val_mAP50": 0.9281,
+      "val_AP50_vdv_gan": 0.9892,
+      "val_AP50_vdv_xa": 0.867,
+      "lr": 1.89e-05,
+      "time_sec": 10.7
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.197,
+      "val_mAP50": 0.9166,
+      "val_AP50_vdv_gan": 0.9645,
+      "val_AP50_vdv_xa": 0.8687,
+      "lr": 1.41e-05,
+      "time_sec": 10.6
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.1731,
+      "val_mAP50": 0.9298,
+      "val_AP50_vdv_gan": 0.9916,
+      "val_AP50_vdv_xa": 0.868,
+      "lr": 1.02e-05,
+      "time_sec": 10.7
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.1626,
+      "val_mAP50": 0.9302,
+      "val_AP50_vdv_gan": 0.9908,
+      "val_AP50_vdv_xa": 0.8695,
+      "lr": 7.3e-06,
+      "time_sec": 13.6
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.157,
+      "val_mAP50": 0.9157,
+      "val_AP50_vdv_gan": 0.9636,
+      "val_AP50_vdv_xa": 0.8677,
+      "lr": 5.6e-06,
+      "time_sec": 12.5
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.1419,
+      "val_mAP50": 0.929,
+      "val_AP50_vdv_gan": 0.9923,
+      "val_AP50_vdv_xa": 0.8656,
+      "lr": 5e-06,
+      "time_sec": 10.6
+    }
+  ],
+  "best_val_mAP50": 0.9435341589187551,
+  "test_metrics": {
+    "mAP50": 0.9619893607588708,
+    "AP50_vdv_gan": 0.9657142880984715,
+    "AP50_vdv_xa": 0.95826443341927
+  }
+}

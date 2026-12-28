@@ -1,0 +1,144 @@
+{
+  "description": "Manual foot-point ground truth (pixel coordinates) on test images",
+  "total_annotated": 12,
+  "annotations": [
+    {
+      "image_id": 216,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_019230.jpg",
+      "vdv_gan": [
+        460.0,
+        604.0
+      ],
+      "vdv_xa": [
+        522.0,
+        414.0
+      ]
+    },
+    {
+      "image_id": 218,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_019290.jpg",
+      "vdv_gan": null,
+      "vdv_xa": null
+    },
+    {
+      "image_id": 219,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_019530.jpg",
+      "vdv_gan": [
+        507.0,
+        566.0
+      ],
+      "vdv_xa": [
+        562.0,
+        452.0
+      ]
+    },
+    {
+      "image_id": 222,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_019680.jpg",
+      "vdv_gan": [
+        454.0,
+        546.0
+      ],
+      "vdv_xa": [
+        815.0,
+        455.0
+      ]
+    },
+    {
+      "image_id": 226,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_019860.jpg",
+      "vdv_gan": [
+        509.0,
+        589.0
+      ],
+      "vdv_xa": [
+        997.0,
+        458.0
+      ]
+    },
+    {
+      "image_id": 227,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_019920.jpg",
+      "vdv_gan": [
+        567.0,
+        531.0
+      ],
+      "vdv_xa": [
+        765.0,
+        453.0
+      ]
+    },
+    {
+      "image_id": 230,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_020220.jpg",
+      "vdv_gan": [
+        733.0,
+        617.0
+      ],
+      "vdv_xa": [
+        751.0,
+        407.0
+      ]
+    },
+    {
+      "image_id": 238,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_020580.jpg",
+      "vdv_gan": [
+        841.0,
+        690.0
+      ],
+      "vdv_xa": [
+        664.0,
+        421.0
+      ]
+    },
+    {
+      "image_id": 243,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_020910.jpg",
+      "vdv_gan": [
+        652.0,
+        573.0
+      ],
+      "vdv_xa": [
+        540.0,
+        461.0
+      ]
+    },
+    {
+      "image_id": 244,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_020940.jpg",
+      "vdv_gan": [
+        767.0,
+        645.0
+      ],
+      "vdv_xa": [
+        665.0,
+        422.0
+      ]
+    },
+    {
+      "image_id": 245,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_021030.jpg",
+      "vdv_gan": [
+        693.0,
+        590.0
+      ],
+      "vdv_xa": [
+        753.0,
+        393.0
+      ]
+    },
+    {
+      "image_id": 246,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_021060.jpg",
+      "vdv_gan": [
+        744.0,
+        603.0
+      ],
+      "vdv_xa": [
+        675.0,
+        420.0
+      ]
+    }
+  ]
+}

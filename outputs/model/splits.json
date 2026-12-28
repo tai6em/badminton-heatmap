@@ -1,0 +1,20 @@
+{
+  "mode": "fallback_temporal_block_lt3_matches",
+  "train_matches": [
+    "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion"
+  ],
+  "val_matches": [
+    "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion"
+  ],
+  "test_matches": [
+    "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion"
+  ],
+  "num_train": 174,
+  "num_val": 38,
+  "num_test": 38,
+  "classes": [
+    "__background__",
+    "vdv_gan",
+    "vdv_xa"
+  ]
+}

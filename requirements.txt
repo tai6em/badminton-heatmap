@@ -1,0 +1,8 @@
+# Core deep learning (trên máy local có GPU NVIDIA, ưu tiên cài PyTorch đúng bản CUDA từ pytorch.org;
+# trên Google Colab GPU T4 đã có sẵn torch & torchvision tương thích CUDA)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Xử lý ảnh, video, homography, lọc hình thái học & MOG2
+opencv-python>=4.8.0
+numpy>=1.24.0,<3.0.0

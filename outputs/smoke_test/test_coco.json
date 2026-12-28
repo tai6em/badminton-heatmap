@@ -1,0 +1,144 @@
+{
+  "images": [
+    {
+      "id": 2,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion/Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_000390.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 5,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion/Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_000630.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 8,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion/Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_000930.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 11,
+      "file_name": "Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion/Powerful_Prime_Momota_against_Viktor_Axelsen_to_All_England_Champion__frame_001200.jpg",
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        537.6,
+        396.00000000000006,
+        153.60000000000002,
+        237.59999999999997
+      ],
+      "area": 36495.36,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        576.0,
+        180.0,
+        102.40000000000009,
+        151.2
+      ],
+      "area": 15482.880000000012,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        537.6,
+        396.00000000000006,
+        153.60000000000002,
+        237.59999999999997
+      ],
+      "area": 36495.36,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        576.0,
+        180.0,
+        102.40000000000009,
+        151.2
+      ],
+      "area": 15482.880000000012,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        537.6,
+        396.00000000000006,
+        153.60000000000002,
+        237.59999999999997
+      ],
+      "area": 36495.36,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 8,
+      "category_id": 2,
+      "bbox": [
+        576.0,
+        180.0,
+        102.40000000000009,
+        151.2
+      ],
+      "area": 15482.880000000012,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        537.6,
+        396.00000000000006,
+        153.60000000000002,
+        237.59999999999997
+      ],
+      "area": 36495.36,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 11,
+      "category_id": 2,
+      "bbox": [
+        576.0,
+        180.0,
+        102.40000000000009,
+        151.2
+      ],
+      "area": 15482.880000000012,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "vdv_gan"
+    },
+    {
+      "id": 2,
+      "name": "vdv_xa"
+    }
+  ]
+}
