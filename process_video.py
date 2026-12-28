@@ -69,9 +69,8 @@ class MainCameraFilter:
     """
     Kiểm tra khung hình có phải góc máy chính hay không bằng cách:
     - Chiếu ngược các vạch sân trắng (trừ đường lưới) sang tọa độ pixel trên ảnh.
-    - Kiểm tra tỉ lệ điểm trên vạch khớp màu trắng (S thấp, V cao) trong vùng lân cận vài pixel.
-    - Kiểm tra thêm các điểm mặt sân nằm cách xa vạch trắng để loại trừ cảnh chuyển màn trắng
-      hoặc quay cận cảnh áo trắng.
+    - Kiểm tra tỉ lệ màu trắng thực (S thấp, V cao) trên cả nửa sân xa và nửa sân gần.
+    - Kiểm tra mặt sân bên trong không bị trắng xóa và có độ tương phản rõ so với vạch sân.
     """
 
     def __init__(
@@ -80,9 +79,9 @@ class MainCameraFilter:
         frame_w: int,
         frame_h: int,
         line_white_thresh: float = 0.45,
-        max_interior_white: float = 0.35,
-        white_v_min: int = 150,
-        white_s_max: int = 90,
+        max_interior_white: float = 0.25,
+        white_v_min: int = 175,
+        white_s_max: int = 55,
         line_tol_px: int = 4,
     ):
         self.H_c2i = H_court_to_img
@@ -96,7 +95,7 @@ class MainCameraFilter:
             cv2.MORPH_ELLIPSE, (2 * line_tol_px + 1, 2 * line_tol_px + 1)
         )
 
-        # 1) Lấy mẫu dày dọc các vạch sân sơn trắng (bỏ đường lưới vì không sơn vạch trên sàn)
+        # 1) Lấy mẫu dày dọc các vạch sân sơn trắng (bỏ đường lưới)
         painted_segments = [
             (p1, p2) for p1, p2, kind in get_bwf_court_segments() if kind != "net"
         ]
@@ -142,9 +141,14 @@ class MainCameraFilter:
             & (int_px[:, 1] < frame_h)
         )
         line_px = line_px[valid_line]
+        line_y_m = line_pts_m[valid_line, 1]
         int_px = int_px[valid_int]
 
-        # Cắt sẵn ROI bao quanh sân để chuyển đổi HSV nhanh hơn nhiều
+        # Tách mặt nạ nửa sân xa / nửa sân gần để chặn cảnh cận cảnh chỉ dính 1 góc trắng
+        self.far_line_mask = line_y_m < (COURT_L / 2.0)
+        self.near_line_mask = line_y_m >= (COURT_L / 2.0)
+
+        # Cắt sẵn ROI bao quanh sân để chuyển đổi HSV nhanh hơn
         all_px = np.vstack([line_px, int_px])
         pad = line_tol_px + 2
         self.x1 = max(0, int(all_px[:, 0].min()) - pad)
@@ -164,14 +168,20 @@ class MainCameraFilter:
             (hsv[:, :, 1] <= self.white_s_max) & (hsv[:, :, 2] >= self.white_v_min)
         ).astype(np.uint8)
 
-        # Nở nhẹ mask màu trắng để chịu sai số 2-4 pixel khi hiệu chuẩn hoặc rung nhẹ camera
         dilated = cv2.dilate(white_mask, self.kernel, iterations=1)
 
-        line_ratio = float(dilated[self.line_ry, self.line_rx].mean()) if len(self.line_rx) else 0.0
+        line_hits = dilated[self.line_ry, self.line_rx]
+        line_ratio = float(line_hits.mean()) if len(line_hits) else 0.0
+        far_ratio = float(line_hits[self.far_line_mask].mean()) if np.any(self.far_line_mask) else line_ratio
+        near_ratio = float(line_hits[self.near_line_mask].mean()) if np.any(self.near_line_mask) else line_ratio
         interior_ratio = float(white_mask[self.int_ry, self.int_rx].mean()) if len(self.int_rx) else 0.0
 
-        is_main = (line_ratio >= self.line_white_thresh) and (
-            interior_ratio <= self.max_interior_white
+        is_main = (
+            (line_ratio >= self.line_white_thresh)
+            and (far_ratio >= 0.25)
+            and (near_ratio >= 0.25)
+            and (interior_ratio <= self.max_interior_white)
+            and ((line_ratio - interior_ratio) >= 0.25)
         )
         return is_main, line_ratio, interior_ratio
 
@@ -325,9 +335,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--median_window", type=int, default=5, help="Kích thước cửa sổ lọc median (số lẻ, mặc định: 5).")
     parser.add_argument("--batch_size", type=int, default=4, help="Batch size khi suy luận (mặc định: 4).")
     parser.add_argument("--line_white_thresh", type=float, default=0.45, help="Ngưỡng tỉ lệ trắng trên vạch sân (mặc định: 0.45).")
-    parser.add_argument("--max_interior_white", type=float, default=0.35, help="Ngưỡng tối đa tỉ lệ trắng mặt sân (mặc định: 0.35).")
-    parser.add_argument("--white_v_min", type=int, default=150, help="Ngưỡng V tối thiểu của màu trắng (HSV, mặc định: 150).")
-    parser.add_argument("--white_s_max", type=int, default=90, help="Ngưỡng S tối đa của màu trắng (HSV, mặc định: 90).")
+    parser.add_argument("--max_interior_white", type=float, default=0.25, help="Ngưỡng tối đa tỉ lệ trắng mặt sân (mặc định: 0.25).")
+    parser.add_argument("--white_v_min", type=int, default=175, help="Ngưỡng V tối thiểu của màu trắng (HSV, mặc định: 175).")
+    parser.add_argument("--white_s_max", type=int, default=55, help="Ngưỡng S tối đa của màu trắng (HSV, mặc định: 55).")
     parser.add_argument("--line_tol_px", type=int, default=4, help="Bán kính dung sai vạch trắng tính theo pixel (mặc định: 4).")
     parser.add_argument("--start_sec", type=float, default=0.0, help="Thời điểm bắt đầu xử lý (giây, mặc định: 0).")
     parser.add_argument("--max_seconds", type=float, default=None, help="Giới hạn số giây xử lý (dùng khi muốn test nhanh).")
